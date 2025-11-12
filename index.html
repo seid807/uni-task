@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>FoodKind - Simple and Tasty Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">FoodKind</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Recipes</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="categories-section container">
+            <div class="section-header">
+                <h2>Categories</h2>
+                <a href="#" class="view-all-btn">View All Categories</a>
+            </div>
+            
+            <div class="category-list">
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #e6ffe6;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/1005/1005438.png" alt="Vegan" class="category-img">
+                    </div>
+                    <span>Vegan</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #ffe6e6;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/9482/9482648.png" alt="Meat" class="category-img">
+                    </div>
+                    <span>Meat</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #fff0e6;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/5344/5344349.png" alt="Dessert" class="category-img">
+                    </div>
+                    <span>Dessert</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #f0f8ff;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/2515/2515189.png" alt="Lunch" class="category-img">
+                    </div>
+                    <span>Lunch</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #ffe6e6;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/2136/2136997.png" alt="Chocolate" class="category-img">
+                    </div>
+                    <span>Chocolate</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon-box" style="background-color: #e6ffe6;">
+                        <img src="https://cdn-icons-png.flaticon.com/128/4486/4486721.png" alt="Salad" class="category-img">
+                    </div>
+                    <span>Breakfast</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="recipes-section container">
+            <h3 class="recipes-title">Simple and tasty recipes</h3>
+            <p class="recipes-subtitle">Discover easy and delicious meals you can cook tonight.</p>
+
+            <div class="recipe-grid">
+                <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/12034622/pexels-photo-12034622.jpeg" alt="Cheeseburger" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Big and Juicy Wagyu Beef Cheeseburger!</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 20 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/31393441/pexels-photo-31393441.jpeg" alt="Roasted Salmon" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Fresh Lime Roasted Salmon with Ginger Sauce</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 30 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/30892986/pexels-photo-30892986.jpeg" alt="Pancakes" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Strawberry Oatmeal Pancakes with Honey Syrup</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 10 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card full-span-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/8963428/pexels-photo-8963428.jpeg" alt="Mixed Salad" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Fresh-crunchy-testing Mixed Mayonnaise Salad</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 20 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/718742/pexels-photo-718742.jpeg" alt="Meatballs" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Chicken Meatballs with Cream Cheese</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 25 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="recipe-card recipe-banner">
+                    <div class="banner-content">
+                        <img src="https://images.pexels.com/photos/8352380/pexels-photo-8352380.jpeg" alt="Banner" class="banner-img">
+                        <p>Don't forget to eat healthy food!</p>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/5840080/pexels-photo-5840080.jpeg" alt="Orange Pancakes" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Fruity Pancakes with Orange & Blueberry</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 20 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/34668500/pexels-photo-34668500.jpeg" alt="Chicken Pot" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>The Best Easy One Pot Chicken and Rice</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 30 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="recipe-card">
+                    <div class="card-image-box">
+                        <img src="https://images.pexels.com/photos/33515064/pexels-photo-33515064.jpeg" alt="Creamy Pasta" class="recipe-img">
+                        <span class="bookmark-icon"><i class="far fa-heart"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <h4>The Creamiest Creamy Chicken and Bacon Pasta</h4>
+                        <div class="details">
+                            <span><i class="far fa-clock"></i> 30 Minutes</span>
+                            <span><i class="fas fa-utensils"></i> Simple</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="subscription-section">
+            <div class="container subscription-content">
+                <div class="text-side">
+                    <h2>Deliciousness to your inbox</h2>
+                    <p>Get the best recipes delivered straight to your inbox every week.</p>
+                </div>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="side-image">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">FoodKind</div>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#">Recipes</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="copyright">
+                &copy; 2025 FoodKind. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
